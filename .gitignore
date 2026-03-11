@@ -1,0 +1,56 @@
+# 数据与运行时
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/vendor/
+
+# 前端
+web/node_modules/
+web/dist/
+web/.vite/
+*.local
+
+# 环境与密钥（勿提交敏感配置）
+.env
+.env.local
+.env.*.local
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 日志与临时
+*.log
+/tmp/
+/temp/
+
+# 构建产物（若本地单独构建）
+lightnote
+lightnote-server
+
+# 测试与覆盖率
+coverage/
+*.out
+*.test
+
+web/node_modules/
+web/dist/
+
+data/
